@@ -15,7 +15,7 @@ Opens the DMARC aggregate reports that email providers send you, and shows who i
 ## What it can't do
 
 - It reads aggregate reports only, not failure reports or TLS reports.
-- It names a sender only from a domain that signed the message, or from the networks that Google, Microsoft, Amazon SES, Mailchimp and SendGrid publish. Our copy of those networks is from 23 December 2026 and isn't complete, so some of their servers show only as an address.
+- It names a sender only from a domain that passed the DKIM or SPF check, or from the networks that Google, Microsoft, Amazon SES, Mailchimp and SendGrid publish. Our copy of those networks is from 23 December 2026 and isn't complete, so some of their servers show only as an address.
 - The list of domains that sending services sign with is from general knowledge, and hasn't been checked with each company.
 - A known name isn't proof that the mail is yours. Anyone can open an account with these services.
 
